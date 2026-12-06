@@ -8,8 +8,8 @@
 # Main Page Setup
 
 title: Harry Quantrill's Portfolio # This is what shows up in the tab of the browser
-
-
+url: "https://hqgle.github.io"
+baseurl: "/harryquantrill-portfolio"
 
 # Hero Section
 name: Harry Quantrill
