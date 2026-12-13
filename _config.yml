@@ -21,7 +21,6 @@ description: >- # dont remove this line. this will ignore all new lines until th
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
 profile_image: ./assets/images/profile-image/avatar.jpeg
 
-
 # Link your resume
 # You can place your resume in assets/resume/{resume.pdf or add external link such as pdf saved in google drive 
 resume-url: https://docs.google.com/document/d/1uUx1sGJBfA9mrLVmHiYgVjPRAHxZnEMdEXiNRzhl884/edit?usp=sharing # or /assets/resume/resume.pdf
@@ -44,46 +43,41 @@ external-links:    # input only your own url slug. The icons with missing entrie
 
 # Skills Section - Add the list of your Skills by categories/tools. The indentation for each level needs to be precise. 
 skills:
-  - category: 3D Modeling
-    tools:
-    - Onshape
-    - Solidworks
-    - Creo
-    - Fusion 360 (Autodesk)
-    - Blender (for complex shapes or animations)
-    - Siemens NX
-    - Inventor (Autodesk)
-    - CATIA (Dassault Systèmes)
-  - category: Prototyping
-    tools:
-    - SLA
-    - CNC
-    - FDM
-    - SLS
-    - DMLS
-    - PolyJet Printing
-    - Vacuum Casting
-    - Laser Cutting
-    - Water Jet Cutting
-    - Arduino / Raspberry Pi
-    - Breadboarding for circuit testing
-  - category: Design Standards / Practices
-    tools:
-    - GD&T ASME Y14
-    - ISO fits and tolerances
-    - PLM (PTC Windchill / Arena)   
-  - category: PCB Design
-    tools:
-    - Altium Designer
-    - Altium
-    - Eagle 
-    - KiCad
-  - category: Problem Solving / Risk Management
-    tools:
-    - Root Cause Analysis (e.g., 5 Whys, Fishbone Diagram)
-    - DFMEA / PFMEA 
-    - Six Sigma methodologies
-    - Shain Red-X
+ - category: Machine Commissioning
+   tools:
+   - Testing Optimisation
+   - Precise Mechanical Alignment
+   - Six Sigma Methodologies
+   - Testing Documentation
+   - Standard Operating Procedures Writing
+   - Gear Mechanics
+   - Signal Analysis
+   - Robotic Programming (KUKA, FANUC certified)
+ - category: R&D
+   tools:
+   - Root Cause Analysis
+   - Design of Experiments (DOE)
+   - Technical Design Support
+   - Applications of Machine Theory
+   - Systems Analysis
+   - Detailing Mechanical Design
+   - Prototyping
+   - ISO fits and Tolerances
+ - category: Metrology
+   tools:
+   - GD&T Application
+   - CMM Programming & Operation (Zeiss Certified)
+   - Gear Metrology
+   - General Metrology Theory
+   - Operation of Metrology Equipment (e.g., Dial Test Indicators, Digital Indicators,
+    Digital Callipers, Micrometers, Laser Scanners)
+ - category: Customer Support
+   tools:
+   - Maintenance Visits
+   - Onsite Machine Commissioning
+   - Customer Training
+   - Managing Customer Expectations
+   - Trade Show Setup & Presentation
 
 
 # Contact Form Setup. Setup an account and copy over the key. When someone fills out the form, it will be received in your email.
