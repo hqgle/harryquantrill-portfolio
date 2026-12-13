@@ -19,7 +19,8 @@ description: >- # dont remove this line. this will ignore all new lines until th
   electrical assembly, robotic programming, CMM's.
 
 # Place your profile image in /assets/images/profile-image/folder and edit the file name
-profile_image: ./assets/images/profile-image/avatar.jpeg
+profile_image: /Users/harryquantrill/Pictures/Photos Library.photoslibrary/originals/9/9BC0B1FC-7F16-4781-B192-02B5F31D058D.jpeg
+
 
 # Link your resume
 # You can place your resume in assets/resume/{resume.pdf or add external link such as pdf saved in google drive 
