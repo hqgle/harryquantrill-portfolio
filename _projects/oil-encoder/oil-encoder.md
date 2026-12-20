@@ -1,16 +1,16 @@
 ---
 layout: post
-title: Super Heavy Booster Catch (Demo Only)
-description:  (I have never been employed by / affiliated with SpaceX. This is for demo use only) 
-    Developing the Super Heavy booster catch project involves designing a robust launch tower with "chopstick" arms, advanced control systems for precise booster alignment, and integrating sophisticated software for real-time trajectory adjustments and structural engineering to handle immense forces.
+title: Oil Proofing Our Rotary Encoder
+description: Our flagship series of machines (Single Flank Teststations) consistently had the same complaints. Oil required for the testing was consistently contaminating the encoder. As the encoders being used were not IP64F rated, oil contamination led to serious issues with the instrument of our measurement. In some cases, the encoder could be cleaned, but in others, the whole read-head would need to be replaced. From the discovery process, I defined the issue being intrinsic to the design. Meaning the issue would be present on all encoders within the SFT range. This accounts for over 300 instances. 
 skills: 
-  - Structural analysis
-  - Aerodynamic design
-  - Propulsion system integration
+  - Experimental Theory 
+  - Sealing Design (Gasketing and O-rings)
+  - Root Cause Analysis
   - Control Algorithem 
-  - Welding
-  - Metal forming
-  - Thermal simulation
+  - Mechanical Design - Detailing 
+  - ISO fits and Tolerances
+  - Project Management
+
 
 main-image: /project2.jpg
 ---
