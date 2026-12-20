@@ -19,6 +19,8 @@ main-image: /project2.jpg
 
 # Experiments
 Used for the title (already generated automatically at the top)
+# Experiments 2
+Used for the title (already generated automatically at the top)
 ## Header 2  
 Use this for the header of each section
 ### Header 3 
