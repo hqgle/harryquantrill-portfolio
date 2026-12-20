@@ -1,21 +1,23 @@
 ---
 layout: post
-title: Oil Proofing Our Rotary Encoder
+title: Oil Proofing Rotary Encoder
 description: Our flagship series of machines (Single Flank Teststations) consistently had the same complaints. Oil required for the testing was consistently contaminating the encoder. As the encoders being used were not IP64F rated, oil contamination led to serious issues with the instrument of our measurement. In some cases, the encoder could be cleaned, but in others, the whole read-head would need to be replaced. From the discovery process, I defined the issue being intrinsic to the design. Meaning the issue would be present on all encoders within the SFT range. This accounts for over 300 instances. 
 skills: 
   - Experimental Theory 
   - Sealing Design (Gasketing and O-rings)
   - Root Cause Analysis
-  - Control Algorithem 
   - Mechanical Design - Detailing 
   - ISO fits and Tolerances
   - Project Management
+  - Results Presentation
 
 
 main-image: /project2.jpg
 ---
 
 ---
+# Research
+
 # Header 1 
 Used for the title (already generated automatically at the top)
 ## Header 2  
@@ -96,6 +98,9 @@ console.log(x);
 
 ## Adding external links
 [Wikipedia](https://en.wikipedia.org)
+[Results Encoder 1]()
+[Results Encoder 3]()
+[Results Encoder 3]()
 
 
 ## Adding block quote
