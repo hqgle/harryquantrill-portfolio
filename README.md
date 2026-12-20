@@ -125,7 +125,7 @@ Only the icons for the accounts that you enter will appear.
   ![formspreeimage](/assets/readme/formspree.png)
 
   ```yaml
-  formspree-key:   https://formspree.io/f/{8-digit key}
+  formspree-key:   {8-digit key}
   ```
 
 - **(optional)** you chan change your color theme by inputting color hex code for a few variables. Feel free to be creative!
