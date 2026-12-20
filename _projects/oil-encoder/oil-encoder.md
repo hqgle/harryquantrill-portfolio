@@ -16,9 +16,8 @@ main-image: /project2.jpg
 ---
 
 ---
-# Research
 
-# Header 1 
+# Experiments
 Used for the title (already generated automatically at the top)
 ## Header 2  
 Use this for the header of each section
