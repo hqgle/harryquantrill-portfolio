@@ -1,9 +1,11 @@
 ---
 layout: post
-title: project title
-description:  short description of the project
+title: Universal Vice
+description:  Manufactured a universal vice.
 skills: 
-- skill 1
-- skill 2
+- Manual Turning & Millimng
+- CNC Milling
+- GD&T
+
 main-image: /universal vice.jpeg
 ---
