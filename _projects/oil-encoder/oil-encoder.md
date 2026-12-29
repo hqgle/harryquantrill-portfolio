@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Oil Proofing Rotary Encoder
-description: Our flagship series of machines (Single Flank Teststations) consistently had the same complaints. Oil required for the testing was consistently contaminating the encoder. As the encoders being used were not IP64F rated, oil contamination led to serious issues with the instrument of our measurement. In some cases, the encoder could be cleaned, but in others, the whole read-head would need to be replaced. From the discovery process, I defined the issue being intrinsic to the design. Meaning the issue would be present on all encoders within the SFT range. This accounts for over 300 instances. 
+description: Our flagship series of machines (Single Flank Teststations or SFT) consistently had the same complaint. The oil required for testing consistently contaminated the encoder. Because the encoders used were not IP64F rated, oil contamination caused serious issues with our measurement instrument. In some cases, the encoder could be cleaned, but in others, the whole read-head would need to be replaced. From the discovery process, I determined the issue was intrinsic to the design. Meaning the issue would be present on all encoders within the SFT range. This accounted for close to 150 machines over 10 years of production.
 skills: 
   - Experimental Theory 
   - Sealing Design (Gasketing and O-rings)
@@ -17,10 +17,25 @@ main-image: /project2.jpg
 
 ---
 
-# Experiments
-Used for the title (already generated automatically at the top)
+# Overview
+This project relied on qualitative experimental results due to the pass/fail nature of the experiments, as well as the difficulty of measuring small quantities of oil. The design logic was from ISO documentation. During the process, I ensured that any conclusions, experiment changes, or design changes were supported by evidence and logic. 
+# Experiments 1
+During these sets of experiments, I refined the experimental process while discovering the direct cause of oil ingress.
+## Header 2  
+Use this for the header of each section
+### Header 3 
+Use this to have subsection if needed
+
 # Experiments 2
-Used for the title (already generated automatically at the top)
+During these sets of experiments, I refined the experimental process while discovering the direct cause of oil ingress.
+## Header 2  
+Use this for the header of each section
+### Header 3 
+Use this to have subsection if needed
+
+# Experiments 3
+This experimental set was the first where a new design was tested. I also introduced a new experimental process that allowed the development 
+cycle to accelerate. It was discovered that the process was 
 ## Header 2  
 Use this for the header of each section
 ### Header 3 
