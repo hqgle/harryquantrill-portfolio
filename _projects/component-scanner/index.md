@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Universal Vice
-description:  Manufactured a universal vice. The 17 part assembly was the first milestone I had in a professional engineering environment. I completed this over the course of my first quater at Gleason Metroogy Systems. Most commonly utalising manual turning and milling stations, I also seldom created CNC tooling paths for perculiar geometries. 
+title: Component Scanner
+description: I VIBE coded a JavaScript application to be used with a mobile device that utilises an SQL database to track customer components we use for testing. The implementation of my program contributed to a pass for ISO 9001 - the quality specification the company previously failed to uphold.
 skills: 
-- Manual Turning & Millimng
-- CNC Milling
-- GD&T
-- Quality Inspection
-- 
+- JavaScript programming and debugging
+- SQL programming and debugging
+- Implementation of AI (Gemini)
+- Application workflow optimisation
+- Product development
 
 main-image: /universal vice.jpeg
 ---
