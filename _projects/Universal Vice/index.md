@@ -14,7 +14,7 @@ main-image: /universal vice.jpeg
 
 # Machining Skills
 
-## Manual Turning
+## Manual Turning:
 The screw was the hardest part I had to turn. Not because of tight tolerances, but because I had to turn the screw manually. With the limited mounting surface and my inexperience performing this operation, I found it quite difficult to achieve a good finish. Along most of the shank, the finish was good, but near the head of the screw, where I failed to stop the lathe in the same position consistently, the finish became uneven.
 
 
