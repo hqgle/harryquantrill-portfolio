@@ -20,7 +20,7 @@ The screw was the hardest part I had to turn. Not because of tight tolerances, b
 
 
 ### Embeed images
-{% include image-gallery.html images="project2.jpg" height="400" %} 
+{% include image-gallery.html images="Thread.jpg" height="400" %} 
 place the images in project folder/images then update the file path.  
 
 ## Manual Milling
