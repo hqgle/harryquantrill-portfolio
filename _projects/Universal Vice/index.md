@@ -11,6 +11,7 @@ skills:
 - Quality Inspection
 
 main-image: /universal vice.jpeg
+---
 
 # Machining Skills
 
